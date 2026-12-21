@@ -171,3 +171,13 @@ This project currently does not have a specified open-source license. Please con
 \<p align="center">   ⭐ If you like this project, consider giving it a star! \</p>
 
 \<p align="center">   \<strong>Thank you for visiting Neon Rush!\</strong> \</p>
+## 📸 Game Screenshots
+
+### Main Menu
+![Neon Rush Main Menu](screenshots/main_menu.png)
+
+### Gameplay
+![Neon Rush Gameplay](screenshots/gameplay1.png)
+
+### Vehicle Upgrades
+![Neon Rush Vehicle Upgrades](screenshots/gameplay2.png)
